@@ -49,18 +49,18 @@
       "currency": "BAM",
       "fx_rate_eur": 1.95583,
       "petrol95": {
-        "local": 2.84,
+        "local": 2.83,
         "eur": 1.45
       },
       "diesel": {
-        "local": 3.47,
+        "local": 3.46,
         "eur": 1.77
       },
       "lpg": {
         "local": 1.59,
         "eur": 0.81
       },
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-12 22:49 UTC"
     },
     {
       "name": "Montenegro",
