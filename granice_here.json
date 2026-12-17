@@ -1,13 +1,5 @@
 {
-  "scraped_at": "2026-12-17T00:51:59+00:00",
+  "scraped_at": "2026-12-17T07:05:10+00:00",
   "source": "HERE Traffic",
-  "crossings": {
-    "batrovci": {
-      "category": "kolona",
-      "criticality": "minor",
-      "closed": false,
-      "desc": "At Granični prijelaz Bajakovo - Backed-up traffic. Approach with care",
-      "length_km": 0.0
-    }
-  }
+  "crossings": {}
 }
