@@ -190,7 +190,7 @@
       "name": "Romania",
       "flag": "🇷🇴",
       "currency": "RON",
-      "fx_rate_eur": 5.3492,
+      "fx_rate_eur": 5.3497,
       "petrol95": {
         "local": 8.94,
         "eur": 1.672
@@ -200,7 +200,7 @@
         "eur": 1.848
       },
       "lpg": null,
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-18 21:15 UTC"
     },
     {
       "name": "Kosovo",
