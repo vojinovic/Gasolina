@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-18",
   "countries": [
     {
       "name": "Serbia",
       "flag": "🇷🇸",
       "currency": "RSD",
-      "fx_rate_eur": 116.7665,
+      "fx_rate_eur": 117.284,
       "petrol95": {
-        "local": 195.0,
-        "eur": 1.67
+        "local": 190.0,
+        "eur": 1.62
       },
       "diesel": {
-        "local": 232.0,
-        "eur": 1.98
+        "local": 227.0,
+        "eur": 1.94
       },
       "lpg": {
         "local": 118.9,
@@ -22,7 +22,7 @@
       "diesel_source": "nafta.hr",
       "petrol_source": "nafta.hr",
       "lpg_source": "nafta.hr",
-      "updated": "2026-12-12 05:01 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Croatia",
@@ -49,18 +49,18 @@
       "currency": "BAM",
       "fx_rate_eur": 1.95583,
       "petrol95": {
-        "local": 2.82,
-        "eur": 1.44
+        "local": 2.8,
+        "eur": 1.43
       },
       "diesel": {
-        "local": 3.45,
-        "eur": 1.76
+        "local": 3.41,
+        "eur": 1.74
       },
       "lpg": {
-        "local": 1.6,
+        "local": 1.61,
         "eur": 0.82
       },
-      "updated": "2026-12-15 03:06 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Montenegro",
@@ -68,15 +68,15 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.58,
-        "eur": 1.58
+        "local": 1.62,
+        "eur": 1.62
       },
       "diesel": {
-        "local": 1.82,
-        "eur": 1.82
+        "local": 1.72,
+        "eur": 1.72
       },
       "lpg": null,
-      "updated": "2026-12-07 20:27 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Slovenia",
@@ -84,18 +84,18 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.42,
-        "eur": 1.42
+        "local": 1.46,
+        "eur": 1.46
       },
       "diesel": {
         "local": 1.69,
         "eur": 1.69
       },
       "lpg": {
-        "local": 1.16,
-        "eur": 1.16
+        "local": 1.04,
+        "eur": 1.04
       },
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "North Macedonia",
@@ -107,14 +107,14 @@
         "eur": 1.37
       },
       "diesel": {
-        "local": 88.0,
-        "eur": 1.43
+        "local": 87.5,
+        "eur": 1.42
       },
       "lpg": {
         "local": 55.0,
         "eur": 0.89
       },
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Hungary",
@@ -122,18 +122,18 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.64,
-        "eur": 1.64
+        "local": 1.63,
+        "eur": 1.63
       },
       "diesel": {
-        "local": 1.88,
-        "eur": 1.88
+        "local": 1.86,
+        "eur": 1.86
       },
       "lpg": {
-        "local": 1.14,
-        "eur": 1.14
+        "local": 1.12,
+        "eur": 1.12
       },
-      "updated": "2026-12-15 03:06 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Bulgaria",
@@ -141,15 +141,15 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.427,
-        "eur": 1.427
+        "local": 1.412,
+        "eur": 1.412
       },
       "diesel": {
-        "local": 1.758,
-        "eur": 1.758
+        "local": 1.726,
+        "eur": 1.726
       },
       "lpg": null,
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Albania",
@@ -161,14 +161,14 @@
         "eur": 1.63
       },
       "diesel": {
-        "local": 190.0,
-        "eur": 1.9
+        "local": 185.0,
+        "eur": 1.85
       },
       "lpg": {
-        "local": 68.0,
-        "eur": 0.68
+        "local": 65.0,
+        "eur": 0.65
       },
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Greece",
@@ -176,31 +176,31 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.881,
-        "eur": 1.881
+        "local": 1.882,
+        "eur": 1.882
       },
       "diesel": {
-        "local": 1.909,
-        "eur": 1.909
+        "local": 1.848,
+        "eur": 1.848
       },
       "lpg": null,
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Romania",
       "flag": "🇷🇴",
       "currency": "RON",
-      "fx_rate_eur": 5.3487,
+      "fx_rate_eur": 5.3492,
       "petrol95": {
         "local": 8.94,
         "eur": 1.672
       },
       "diesel": {
-        "local": 10.23,
-        "eur": 1.912
+        "local": 9.89,
+        "eur": 1.848
       },
       "lpg": null,
-      "updated": "2026-12-15 03:06 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     },
     {
       "name": "Kosovo",
@@ -208,15 +208,15 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.46,
-        "eur": 1.46
+        "local": 1.45,
+        "eur": 1.45
       },
       "diesel": {
-        "local": 1.57,
-        "eur": 1.57
+        "local": 1.54,
+        "eur": 1.54
       },
       "lpg": null,
-      "updated": "2026-12-12 05:02 UTC"
+      "updated": "2026-12-18 17:21 UTC"
     }
   ]
 }
