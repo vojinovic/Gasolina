@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T13:01:47+00:00",
+  "scraped_at": "2026-12-19T17:48:59+00:00",
   "source": "AMSS / Uprava granicne policije RS",
   "source_hu": "Magyar Rendorseg (police.hu) - madjarska strana",
   "source_mk": "AMSM (amsm.mk) - makedonska strana",
@@ -38,8 +38,8 @@
         "ulaz": 5
       },
       "tt": {
-        "izlaz": 14,
-        "izlaz_kolona_m": 519,
+        "izlaz": 19,
+        "izlaz_kolona_m": 340,
         "ulaz": 0,
         "ulaz_kolona_m": 0
       }
@@ -56,18 +56,18 @@
       "found": true,
       "amss_name": "HORGOŠ SRBIJA MAĐARSKA AP A1, E-75",
       "hu": {
-        "ulaz": 0,
+        "ulaz": 30,
         "izlaz": 0
       },
       "ba": {
-        "izlaz": 15,
-        "ulaz": 45
+        "izlaz": 10,
+        "ulaz": 25
       },
       "tt": {
         "izlaz": 3,
-        "izlaz_kolona_m": 757,
+        "izlaz_kolona_m": 1022,
         "ulaz": 14,
-        "ulaz_kolona_m": 1770
+        "ulaz_kolona_m": 653
       }
     },
     "kelebija": {
@@ -87,13 +87,13 @@
       },
       "ba": {
         "izlaz": 10,
-        "ulaz": 5
+        "ulaz": 10
       },
       "tt": {
         "izlaz": 0,
         "izlaz_kolona_m": 0,
-        "ulaz": 10,
-        "ulaz_kolona_m": 333
+        "ulaz": 0,
+        "ulaz_kolona_m": 0
       }
     },
     "batrovci": {
@@ -108,14 +108,14 @@
       "found": true,
       "amss_name": "BATROVCI sa Hrvatske strane GP BAJAKOVO Lipovac, na AP E70",
       "ba": {
-        "izlaz": 60,
-        "ulaz": 750
+        "izlaz": 10,
+        "ulaz": 90
       },
       "tt": {
         "izlaz": 0,
         "izlaz_kolona_m": 0,
-        "ulaz": 15,
-        "ulaz_kolona_m": 913
+        "ulaz": 16,
+        "ulaz_kolona_m": 382
       }
     },
     "presevo": {
@@ -135,7 +135,7 @@
         "opsto": 0
       },
       "ba": {
-        "izlaz": 5,
+        "izlaz": 50,
         "ulaz": 15
       },
       "tt": {
@@ -196,7 +196,7 @@
       },
       "ba": {
         "izlaz": 5,
-        "ulaz": 5
+        "ulaz": 10
       }
     },
     "dojran": {
@@ -218,7 +218,7 @@
       },
       "ba": {
         "izlaz": 10,
-        "ulaz": 15
+        "ulaz": 5
       }
     }
   }
