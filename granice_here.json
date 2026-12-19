@@ -1,13 +1,5 @@
 {
-  "scraped_at": "2026-12-19T02:35:38+00:00",
+  "scraped_at": "2026-12-19T09:01:18+00:00",
   "source": "HERE Traffic",
-  "crossings": {
-    "batrovci": {
-      "category": "zatvoren prelaz",
-      "criticality": "critical",
-      "closed": true,
-      "desc": "Between Granični prijelaz Bajakovo and Odmorište Bošnjaci - Closed",
-      "length_km": 23.2
-    }
-  }
+  "crossings": {}
 }
