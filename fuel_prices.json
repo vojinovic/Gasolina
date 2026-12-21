@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-21",
   "countries": [
     {
       "name": "Serbia",
@@ -53,14 +53,14 @@
         "eur": 1.43
       },
       "diesel": {
-        "local": 3.41,
+        "local": 3.4,
         "eur": 1.74
       },
       "lpg": {
         "local": 1.61,
         "eur": 0.82
       },
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-21 16:31 UTC"
     },
     {
       "name": "Montenegro",
@@ -190,17 +190,17 @@
       "name": "Romania",
       "flag": "🇷🇴",
       "currency": "RON",
-      "fx_rate_eur": 5.3497,
+      "fx_rate_eur": 5.3488,
       "petrol95": {
         "local": 8.94,
         "eur": 1.672
       },
       "diesel": {
-        "local": 9.89,
+        "local": 9.88,
         "eur": 1.848
       },
       "lpg": null,
-      "updated": "2026-12-18 21:15 UTC"
+      "updated": "2026-12-21 16:31 UTC"
     },
     {
       "name": "Kosovo",
