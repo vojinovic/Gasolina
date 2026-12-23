@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T17:47:53+00:00",
+  "scraped_at": "2026-12-23T22:44:44+00:00",
   "source": "AMSS / Uprava granicne policije RS",
   "source_hu": "Magyar Rendorseg (police.hu) - madjarska strana",
   "source_mk": "AMSM (amsm.mk) - makedonska strana",
@@ -35,10 +35,10 @@
       "amss_name": "GRADINA (Dimitrovgrad Srbija Bugarska AP E80)",
       "ba": {
         "izlaz": 10,
-        "ulaz": 5
+        "ulaz": 10
       },
       "tt": {
-        "izlaz": 12,
+        "izlaz": 10,
         "izlaz_kolona_m": 328,
         "ulaz": 0,
         "ulaz_kolona_m": 0
@@ -56,18 +56,18 @@
       "found": true,
       "amss_name": "HORGOŠ SRBIJA MAĐARSKA AP A1, E-75",
       "hu": {
-        "ulaz": 60,
-        "izlaz": 30
+        "ulaz": 45,
+        "izlaz": 0
       },
       "ba": {
         "izlaz": 10,
-        "ulaz": 10
+        "ulaz": 150
       },
       "tt": {
-        "izlaz": 3,
-        "izlaz_kolona_m": 218,
-        "ulaz": 8,
-        "ulaz_kolona_m": 507
+        "izlaz": 0,
+        "izlaz_kolona_m": 0,
+        "ulaz": 14,
+        "ulaz_kolona_m": 615
       }
     },
     "kelebija": {
@@ -82,7 +82,7 @@
       "found": true,
       "amss_name": "KELEBIJA Srbija-Mađarska",
       "hu": {
-        "ulaz": 0,
+        "ulaz": 30,
         "izlaz": 0
       },
       "ba": {
@@ -92,8 +92,8 @@
       "tt": {
         "izlaz": 0,
         "izlaz_kolona_m": 0,
-        "ulaz": 4,
-        "ulaz_kolona_m": 136
+        "ulaz": 5,
+        "ulaz_kolona_m": 401
       }
     },
     "batrovci": {
@@ -114,8 +114,8 @@
       "tt": {
         "izlaz": 0,
         "izlaz_kolona_m": 0,
-        "ulaz": 4,
-        "ulaz_kolona_m": 174
+        "ulaz": 17,
+        "ulaz_kolona_m": 492
       }
     },
     "presevo": {
@@ -135,8 +135,8 @@
         "opsto": 0
       },
       "ba": {
-        "izlaz": 50,
-        "ulaz": 15
+        "izlaz": 25,
+        "ulaz": 5
       },
       "tt": {
         "izlaz": 0,
@@ -196,7 +196,7 @@
       },
       "ba": {
         "izlaz": 10,
-        "ulaz": 15
+        "ulaz": 10
       }
     },
     "dojran": {
