@@ -1,13 +1,5 @@
 {
-  "scraped_at": "2026-12-24T03:07:51+00:00",
+  "scraped_at": "2026-12-24T10:51:48+00:00",
   "source": "HERE Traffic",
-  "crossings": {
-    "batrovci": {
-      "category": "nezgoda",
-      "criticality": "minor",
-      "closed": false,
-      "desc": "At Granični prijelaz Bajakovo - Accident",
-      "length_km": null
-    }
-  }
+  "crossings": {}
 }
