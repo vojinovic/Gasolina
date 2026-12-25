@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21",
+  "checked_at": "2026-12-25",
   "countries": [
     {
       "name": "Serbia",
@@ -49,18 +49,18 @@
       "currency": "BAM",
       "fx_rate_eur": 1.95583,
       "petrol95": {
-        "local": 2.8,
+        "local": 2.79,
         "eur": 1.43
       },
       "diesel": {
-        "local": 3.4,
-        "eur": 1.74
+        "local": 3.39,
+        "eur": 1.73
       },
       "lpg": {
         "local": 1.61,
         "eur": 0.82
       },
-      "updated": "2026-12-21 16:31 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Montenegro",
@@ -72,11 +72,11 @@
         "eur": 1.62
       },
       "diesel": {
-        "local": 1.72,
-        "eur": 1.72
+        "local": 1.7,
+        "eur": 1.7
       },
       "lpg": null,
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Slovenia",
@@ -84,18 +84,18 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.46,
-        "eur": 1.46
+        "local": 1.56,
+        "eur": 1.56
       },
       "diesel": {
-        "local": 1.69,
-        "eur": 1.69
+        "local": 1.7,
+        "eur": 1.7
       },
       "lpg": {
-        "local": 1.04,
-        "eur": 1.04
+        "local": 1.01,
+        "eur": 1.01
       },
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "North Macedonia",
@@ -107,14 +107,14 @@
         "eur": 1.37
       },
       "diesel": {
-        "local": 87.5,
-        "eur": 1.42
+        "local": 86.0,
+        "eur": 1.4
       },
       "lpg": {
         "local": 55.0,
         "eur": 0.89
       },
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Hungary",
@@ -133,7 +133,8 @@
         "local": 1.12,
         "eur": 1.12
       },
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-18 17:21 UTC",
+      "stale_since": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Bulgaria",
@@ -141,15 +142,15 @@
       "currency": "EUR",
       "fx_rate_eur": 1.0,
       "petrol95": {
-        "local": 1.412,
-        "eur": 1.412
+        "local": 1.404,
+        "eur": 1.404
       },
       "diesel": {
-        "local": 1.726,
-        "eur": 1.726
+        "local": 1.668,
+        "eur": 1.668
       },
       "lpg": null,
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Albania",
@@ -157,18 +158,18 @@
       "currency": "ALL",
       "fx_rate_eur": 100.0,
       "petrol95": {
-        "local": 163.0,
-        "eur": 1.63
+        "local": 168.0,
+        "eur": 1.68
       },
       "diesel": {
-        "local": 185.0,
-        "eur": 1.85
+        "local": 190.0,
+        "eur": 1.9
       },
       "lpg": {
-        "local": 65.0,
-        "eur": 0.65
+        "local": 68.0,
+        "eur": 0.68
       },
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Greece",
@@ -180,27 +181,27 @@
         "eur": 1.882
       },
       "diesel": {
-        "local": 1.848,
-        "eur": 1.848
+        "local": 1.798,
+        "eur": 1.798
       },
       "lpg": null,
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Romania",
       "flag": "🇷🇴",
       "currency": "RON",
-      "fx_rate_eur": 5.3488,
+      "fx_rate_eur": 5.3489,
       "petrol95": {
         "local": 8.94,
         "eur": 1.672
       },
       "diesel": {
-        "local": 9.88,
-        "eur": 1.848
+        "local": 10.16,
+        "eur": 1.9
       },
       "lpg": null,
-      "updated": "2026-12-21 16:31 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     },
     {
       "name": "Kosovo",
@@ -212,11 +213,11 @@
         "eur": 1.45
       },
       "diesel": {
-        "local": 1.54,
-        "eur": 1.54
+        "local": 1.53,
+        "eur": 1.53
       },
       "lpg": null,
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-25 18:17 UTC"
     }
   ]
 }
