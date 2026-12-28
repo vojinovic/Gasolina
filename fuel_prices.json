@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-26",
+  "checked_at": "2026-12-28",
   "countries": [
     {
       "name": "Serbia",
       "flag": "🇷🇸",
       "currency": "RSD",
-      "fx_rate_eur": 117.284,
+      "fx_rate_eur": 116.875,
       "petrol95": {
-        "local": 190.0,
-        "eur": 1.62
+        "local": 187.0,
+        "eur": 1.6
       },
       "diesel": {
-        "local": 227.0,
-        "eur": 1.94
+        "local": 226.0,
+        "eur": 1.93
       },
       "lpg": {
         "local": 118.9,
@@ -22,7 +22,7 @@
       "diesel_source": "nafta.hr",
       "petrol_source": "nafta.hr",
       "lpg_source": "nafta.hr",
-      "updated": "2026-12-18 17:21 UTC"
+      "updated": "2026-12-28 17:27 UTC"
     },
     {
       "name": "Croatia",
@@ -49,18 +49,18 @@
       "currency": "BAM",
       "fx_rate_eur": 1.95583,
       "petrol95": {
-        "local": 2.79,
-        "eur": 1.43
+        "local": 2.78,
+        "eur": 1.42
       },
       "diesel": {
-        "local": 3.39,
+        "local": 3.38,
         "eur": 1.73
       },
       "lpg": {
-        "local": 1.61,
-        "eur": 0.82
+        "local": 1.62,
+        "eur": 0.83
       },
-      "updated": "2026-12-25 18:17 UTC"
+      "updated": "2026-12-28 17:27 UTC"
     },
     {
       "name": "Montenegro",
@@ -88,14 +88,14 @@
         "eur": 1.56
       },
       "diesel": {
-        "local": 1.7,
-        "eur": 1.7
+        "local": 1.68,
+        "eur": 1.68
       },
       "lpg": {
         "local": 1.01,
         "eur": 1.01
       },
-      "updated": "2026-12-25 18:17 UTC"
+      "updated": "2026-12-28 17:27 UTC"
     },
     {
       "name": "North Macedonia",
@@ -191,7 +191,7 @@
       "name": "Romania",
       "flag": "🇷🇴",
       "currency": "RON",
-      "fx_rate_eur": 5.3489,
+      "fx_rate_eur": 5.3487,
       "petrol95": {
         "local": 8.94,
         "eur": 1.672
@@ -201,7 +201,7 @@
         "eur": 1.9
       },
       "lpg": null,
-      "updated": "2026-12-25 18:17 UTC"
+      "updated": "2026-12-28 17:27 UTC"
     },
     {
       "name": "Kosovo",
